@@ -114,7 +114,7 @@ The layout is designed to be simple, readable and easy to navigate.
 
 **Project Type:** Gym and Fitness Website
 
-**Developer:** Nikesh Joti
+**Developer : Santosh Bholan
 
 **Technologies:** HTML, CSS, JavaScript and jQuery
 
