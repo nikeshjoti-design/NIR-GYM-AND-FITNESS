@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Us - NIR Gym & Fitness</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>NIR GYM & FITNESS</h1>
+        <p>Start Your Fitness Journey Today</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">Services</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="join.html">Join</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section>
+        <h2>Join NIR Gym & Fitness</h2>
+
+        <p>
+            Complete the form below to express your interest
+            in joining NIR Gym & Fitness.
+        </p>
+
+        <form action="#" method="post">
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter your full name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone"
+                   placeholder="Enter your phone number" required>
+
+            <label for="membership">Choose Membership</label>
+            <select id="membership" name="membership" required>
+                <option value="">Select a membership</option>
+                <option value="Basic">Basic Membership</option>
+                <option value="Standard">Standard Membership</option>
+                <option value="Premium">Premium Membership</option>
+            </select>
+
+            <label for="goal">Your Fitness Goal</label>
+            <textarea id="goal" name="goal"
+                      placeholder="Tell us about your fitness goals"></textarea>
+
+            <button type="submit" class="btn">Submit Registration</button>
+
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; <span id="year">2026</span> NIR Gym & Fitness. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
